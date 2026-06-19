@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E-Commerce Dashboard</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<h1>E-Commerce Product Dashboard</h1>
+
+<div class="controls">
+    <input type="text" id="searchInput" placeholder="Search Product">
+
+    <select id="categoryFilter">
+        <option value="all">All</option>
+        <option value="men's clothing">Men's Clothing</option>
+        <option value="women's clothing">Women's Clothing</option>
+        <option value="electronics">Electronics</option>
+        <option value="jewelery">Jewelry</option>
+    </select>
+
+    <h3>🛒 Cart Count: <span id="cartCount">0</span></h3>
+</div>
+
+<div id="loading">Loading Products...</div>
+
+<div id="stats"></div>
+
+<div id="products"></div>
+
+<script src="script9.js"></script>
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fake Store Clone</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<header>
+    <h1>🛍 Fake Store Clone</h1>
+
+    <div class="controls">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search products..."
+        >
+
+        <select id="categoryFilter">
+            <option value="all">All Categories</option>
+            <option value="men's clothing">Men's Clothing</option>
+            <option value="women's clothing">Women's Clothing</option>
+            <option value="electronics">Electronics</option>
+            <option value="jewelery">Jewelry</option>
+        </select>
+    </div>
+
+    <div class="cart-box">
+        🛒 Cart:
+        <span id="cartCount">0</span>
+        Items |
+        Total:
+        $<span id="cartTotal">0</span>
+    </div>
+</header>
+
+<div id="loading">Loading Products...</div>
+
+<div id="stats"></div>
+
+<div id="products"></div>
+
+</body>
+
+<script src="script9.js"></script>
+</html>
+
